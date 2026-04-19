@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+Sitemap: https://sovasofushka-ux.github.io/Venera_site1/
+
